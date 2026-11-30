@@ -27,16 +27,32 @@ nav a { font-size: .9rem; text-underline-offset: .3em; }
 .abertura-texto { max-width: 33rem; }
 .rotulo { color: var(--vinho); font-size: .875rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.02; letter-spacing: -.045em; }
-h1 { font-size: clamp(3.25rem, 6.2vw, 5.9rem); margin-block: .8rem 1.25rem; }
+h1 { font-size: clamp(2.65rem, 5.7vw, 5.35rem); margin-block: .7rem 1.1rem; }
 h2 { font-size: clamp(2.5rem, 5.3vw, 4.45rem); margin-block: .6rem 1.25rem; }
-.resumo { max-width: 34ch; font-size: 1.13rem; }
+.resumo { max-width: 43ch; font-size: 1.13rem; }
+.abertura-inclusos { margin-top: 1rem; color: var(--vinho); font-weight: 700; }
+.abertura-inclusos span { margin-inline: .2rem; }
 .botao { display: inline-block; margin-top: 1.6rem; padding: .82rem 1.25rem; border-radius: .2rem; background: var(--vinho); color: white; font-weight: 700; text-decoration: none; }
 .botao:hover { background: #602832; }
 .abertura-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.15rem; margin-top: 1.6rem; }
 .abertura-acoes .botao { margin-top: 0; }
 .link-bonus { color: var(--vinho); font-size: .95rem; font-weight: 700; text-underline-offset: .2em; }
-.foto { overflow: hidden; aspect-ratio: 1 / 1.06; border-radius: 48% 48% .22rem .22rem / 31% 31% .22rem .22rem; background: #aa825e; }
-.foto img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.foto img { display: block; width: 100%; height: auto; aspect-ratio: 1.2; object-fit: cover; border-radius: 48% 48% .25rem .25rem / 27% 27% .25rem .25rem; }
+.foto figcaption { margin-top: .6rem; color: var(--vinho); font-size: .875rem; font-weight: 650; }
+.previa { border-block: 1px solid var(--traco); background: #f4ead8; }
+.previa-dentro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, .8fr);
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+  padding-block: 3.5rem;
+}
+.previa-texto { max-width: 34rem; }
+.previa-texto ul { margin-bottom: 0; padding-left: 1.2rem; }
+.previa-texto li + li { margin-top: .35rem; }
+.previa-pagina { justify-self: center; width: min(100%, 16.5rem); text-align: center; }
+.previa-pagina img { display: block; width: 100%; height: auto; border: 1px solid var(--traco); border-radius: .2rem; box-shadow: .35rem .6rem 1.25rem #20372d20; }
+.previa-pagina figcaption { margin-top: .75rem; color: var(--vinho); font-weight: 650; text-underline-offset: .2em; }
 .cardapio { background: var(--pinheiro); color: var(--creme); }
 .conteudo { padding-block: 4rem; }
 .cardapio .rotulo { color: var(--ouro); }
@@ -90,7 +106,7 @@ h2 { font-size: clamp(2.5rem, 5.3vw, 4.45rem); margin-block: .6rem 1.25rem; }
 .prato-categoria { color: var(--vinho); font-size: .875rem; font-weight: 700; }
 .prato h4 { margin: .25rem 0 .5rem; font: bold 1.45rem/1.1 Georgia, serif; }
 .prato a { display: inline-block; margin-top: .6rem; color: var(--vinho); text-underline-offset: .2em; }
-.bonus { padding-block: 4rem 0; }
+.bonus { padding-block: 4rem; }
 .bonus h2 { max-width: 20ch; margin-bottom: .65rem; }
 .bonus-intro { max-width: 52ch; }
 .bonus-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.6rem; }
@@ -112,7 +128,7 @@ summary { cursor: pointer; font-weight: 700; }
 .receita h3 { margin-top: 1rem; font-size: 1rem; }
 .receita ul, .receita ol, .oferta ul { padding-left: 1.25rem; }
 .receita li + li, .oferta li + li { margin-top: .4rem; }
-.oferta { border-block: 1px solid var(--traco); background: #f4ead8; }
+.oferta { border-top: 1px solid var(--traco); background: #f4ead8; }
 .oferta-dentro {
   display: grid;
   grid-template-columns: minmax(0, 12rem) minmax(0, 1fr);
@@ -127,18 +143,25 @@ summary { cursor: pointer; font-weight: 700; }
 .oferta-bonus { margin-bottom: 1rem; padding: .85rem 1rem; border-left: .2rem solid var(--vinho); border-radius: .15rem; background: var(--creme); }
 .oferta-bonus p { margin-top: .15rem; font-size: .9rem; }
 .oferta ul { margin: 0; }
+.preco-oferta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; margin-block: 1.2rem .7rem; }
+.preco-oferta strong { color: var(--vinho); font: bold clamp(2.25rem, 4vw, 3rem)/1.05 Georgia, serif; }
+.preco-oferta span { font-size: .95rem; }
+.oferta .botao, .fechamento .botao { margin-top: 0; }
 .entrega-compra { margin-top: .65rem; font-size: .9rem; }
+.fechamento { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; border-top: 1px solid var(--traco); padding-block: 2rem; }
+.fechamento h2 { margin: 0 0 .45rem; font-size: clamp(1.9rem, 4vw, 2.6rem); }
 .rodape { padding-block: 1.45rem; font-size: .9rem; }
 
 @media (max-width: 48rem) {
-  .abertura, .amostra { grid-template-columns: 1fr; }
-  .abertura { gap: 2.25rem; padding-block: 2.5rem; }
-  .foto { max-width: 34rem; aspect-ratio: 1.14; }
+  .abertura, .amostra, .previa-dentro { grid-template-columns: 1fr; }
+  .abertura { gap: 1.4rem; padding-block: 1.85rem 2.5rem; }
+  .abertura-acoes { margin-top: 1rem; }
+  .foto { max-width: 34rem; }
+  .foto img { aspect-ratio: 1.5; }
   .menu { grid-template-columns: 1fr 1fr; gap: 0 1.25rem; }
   .cardapio-abertura { grid-template-columns: 1fr; gap: .5rem; }
   .carrossel-lista { grid-auto-columns: calc((100% - 1rem) / 2); }
-  .conteudo, .amostra, .oferta-dentro { padding-block: 2.75rem; }
-  .bonus { padding-top: 2.75rem; }
+  .conteudo, .amostra, .oferta-dentro, .previa-dentro, .bonus { padding-block: 2.75rem; }
   .oferta-dentro { grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; }
   .oferta-cabecalho { align-self: center; }
   .capa { grid-row: auto; }

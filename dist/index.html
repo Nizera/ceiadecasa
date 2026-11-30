@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Dez receitas para a ceia de Natal, com cardápio para seis, lista de compras, cronograma de preparo e dois bônus para imprimir.">
-  <title>Ceia de Casa | Receitas de Natal</title>
+  <meta name="description" content="Receitas de Natal para reunir a família à mesa. São 10 receitas, cardápio para seis, lista de compras, cronograma e dois bônus para imprimir.">
+  <title>Ceia de Casa | Receitas de Natal em família</title>
   <link rel="stylesheet" href="./estilo.css">
   <script src="./checkout.js" defer></script>
   <script src="./cardapio.js" defer></script>
@@ -16,8 +16,8 @@
     <div class="limite barra">
       <a class="marca" href="#" aria-label="Ceia de Casa, início">Ceia de Casa<span>.</span></a>
       <nav aria-label="Navegação principal">
+        <a href="#por-dentro">Veja por dentro</a>
         <a href="#cardapio">Cardápio</a>
-        <a href="#bonus">Bônus</a>
         <a href="#amostra">Receita grátis</a>
       </nav>
     </div>
@@ -25,17 +25,93 @@
   <main>
     <section class="abertura limite" aria-labelledby="titulo">
       <div class="abertura-texto">
-        <p class="rotulo">E-book de receitas de Natal</p>
-        <h1 id="titulo">Uma ceia de Natal com sabor de casa.</h1>
-        <p class="resumo">Dez receitas, um cardápio para seis e um plano para chegar à hora da ceia com a sobremesa pronta e o assado descansando.</p>
+        <p class="rotulo">E-book Ceia de Casa</p>
+        <h1 id="titulo">Receitas de Natal para reunir a família</h1>
+        <p class="resumo">Prepare uma ceia para seis pessoas com cardápio, lista de compras e cronograma. Adiante parte do preparo na véspera e tenha mais tempo para sentar à mesa com a família.</p>
+        <p class="abertura-inclusos">10 receitas ilustradas <span aria-hidden="true">·</span> 2 bônus para imprimir</p>
         <div class="abertura-acoes">
-          <a class="botao" href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Comprar por R$ 14,90</a>
-          <a class="link-bonus" href="#bonus">Ver os 2 bônus incluídos</a>
+          <a class="botao" href="#por-dentro">Ver o que vem no e-book</a>
+          <a class="link-bonus" href="#cardapio">Ver as 10 receitas</a>
         </div>
       </div>
       <figure class="foto">
-        <img src="./assets/mesa-natalina.jpg" width="1024" height="1536" alt="Mesa de Natal com frango assado, rodelas de laranja, farofa e arroz festivo">
+        <img src="./assets/mesa-posta.jpg" width="1536" height="1024" fetchpriority="high" alt="Mesa de Natal com frango assado, arroz festivo, salada e ponche">
+        <figcaption>Uma ceia para seis, da entrada à sobremesa</figcaption>
       </figure>
+    </section>
+
+    <section class="previa" id="por-dentro" aria-labelledby="titulo-previa">
+      <div class="limite previa-dentro">
+        <div class="previa-texto">
+          <p class="rotulo">Uma página do e-book</p>
+          <h2 id="titulo-previa">Organize o preparo antes de a família chegar</h2>
+          <p>O cronograma mostra o que adiantar na véspera e quando começar cada prato. Você pode deixar a sobremesa pronta e encaixar o assado e os acompanhamentos no horário da ceia.</p>
+          <ul>
+            <li>Lista de compras separada por seção do mercado</li>
+            <li>Receitas com rendimento, tempo e modo de preparo</li>
+            <li>Cardápio completo com porções para seis</li>
+          </ul>
+        </div>
+        <figure class="previa-pagina">
+          <img src="./assets/amostra-cronograma.jpg" width="554" height="960" loading="lazy" alt="Página do e-book com o cronograma de preparo, da véspera até a hora de servir">
+          <figcaption><a href="./assets/amostra-cronograma.jpg">Ampliar o cronograma</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="limite bonus" id="bonus" aria-labelledby="titulo-bonus">
+      <p class="rotulo">2 bônus incluídos</p>
+      <h2 id="titulo-bonus">Do planejamento à mesa posta</h2>
+      <p class="bonus-intro">Veja as folhas que você recebe para imprimir junto com o e-book.</p>
+      <div class="bonus-lista">
+        <article class="bonus-cartao">
+          <div class="bonus-previa bonus-previa-planner">
+            <img src="./assets/bonus/planner-compras.jpg" width="340" height="480" loading="lazy" alt="">
+            <img src="./assets/bonus/planner-cardapio.jpg" width="340" height="480" loading="lazy"
+              alt="Prévias das folhas de cardápio e lista de compras do Planner da Ceia">
+          </div>
+          <div class="bonus-texto">
+            <h3>Planner da Ceia</h3>
+            <p>Três folhas A4 para montar seu cardápio, planejar as porções, organizar as compras e dividir as tarefas até a hora de servir.</p>
+          </div>
+        </article>
+        <article class="bonus-cartao">
+          <div class="bonus-previa bonus-previa-mesa">
+            <img src="./assets/bonus/kit-cartoes.jpg" width="340" height="480" loading="lazy" alt="">
+            <img src="./assets/bonus/kit-menus.jpg" width="340" height="480" loading="lazy"
+              alt="Prévias dos menus e cartões de lugar do Kit Mesa de Natal">
+          </div>
+          <div class="bonus-texto">
+            <h3>Kit Mesa de Natal</h3>
+            <p>Menus, cartões de lugar e identificadores de pratos para imprimir em A4, preencher e usar na mesa.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="oferta" id="ebook" aria-labelledby="titulo-ebook">
+      <div class="limite oferta-dentro">
+        <img class="capa" src="./assets/capa-ceia-de-casa.jpg" width="480" height="832" loading="lazy"
+          alt="Capa do e-book Ceia de Casa">
+        <div class="oferta-cabecalho">
+          <p class="rotulo">E-book + 2 bônus</p>
+          <h2 id="titulo-ebook">Ceia de Casa</h2>
+        </div>
+        <div class="oferta-detalhes">
+          <div class="oferta-bonus">
+            <strong>Planner da Ceia + Kit Mesa de Natal</strong>
+            <p>Os dois bônus estão incluídos no preço do e-book.</p>
+          </div>
+          <ul>
+            <li>10 receitas ilustradas com rendimento, tempo estimado e modo de preparo</li>
+            <li>Cardápio para seis pessoas e lista de compras por seção</li>
+            <li>Cronograma da véspera até a hora de servir</li>
+          </ul>
+          <p class="preco-oferta"><strong>R$ 14,90</strong> <span>Pagamento único</span></p>
+          <a class="botao" href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Comprar e receber os 3 PDFs</a>
+          <p class="entrega-compra">Você recebe os arquivos por e-mail após a confirmação do pagamento na Flowyn.</p>
+        </div>
+      </div>
     </section>
 
     <section class="cardapio" id="cardapio" aria-labelledby="titulo-cardapio">
@@ -43,10 +119,10 @@
         <div class="cardapio-abertura">
           <div>
             <p class="rotulo">O cardápio para seis</p>
-            <h2 id="titulo-cardapio">Da primeira torrada ao último pedaço de pavê</h2>
+            <h2 id="titulo-cardapio">Um cardápio de Natal para seis pessoas</h2>
           </div>
-          <img src="./assets/mesa-posta.jpg" width="1536" height="1024" loading="lazy"
-            alt="Mesa posta com frango assado, arroz, salada e uma jarra de ponche">
+          <img src="./assets/receitas/frango.jpg" width="1536" height="1024" loading="lazy"
+            alt="Frango assado com laranja e alecrim servido em uma travessa">
         </div>
         <dl class="menu">
           <div><dt>Para abrir</dt><dd>Crostini de ricota e laranja</dd></div>
@@ -150,36 +226,6 @@
       </div>
     </section>
 
-    <section class="limite bonus" id="bonus" aria-labelledby="titulo-bonus">
-      <p class="rotulo">2 bônus para imprimir</p>
-      <h2 id="titulo-bonus">Organize a ceia e prepare a mesa</h2>
-      <p class="bonus-intro">Os dois kits em PDF acompanham o e-book na mesma compra.</p>
-      <div class="bonus-lista">
-        <article class="bonus-cartao">
-          <div class="bonus-previa bonus-previa-planner">
-            <img src="./assets/bonus/planner-compras.jpg" width="340" height="480" loading="lazy" alt="">
-            <img src="./assets/bonus/planner-cardapio.jpg" width="340" height="480" loading="lazy"
-              alt="Prévias das folhas de cardápio e lista de compras do Planner da Ceia">
-          </div>
-          <div class="bonus-texto">
-            <h3>Planner da Ceia</h3>
-            <p>Três folhas A4 para montar seu cardápio, planejar as porções, organizar as compras e dividir as tarefas até a hora de servir.</p>
-          </div>
-        </article>
-        <article class="bonus-cartao">
-          <div class="bonus-previa bonus-previa-mesa">
-            <img src="./assets/bonus/kit-cartoes.jpg" width="340" height="480" loading="lazy" alt="">
-            <img src="./assets/bonus/kit-menus.jpg" width="340" height="480" loading="lazy"
-              alt="Prévias dos menus e cartões de lugar do Kit Mesa de Natal">
-          </div>
-          <div class="bonus-texto">
-            <h3>Kit Mesa de Natal</h3>
-            <p>Menus, cartões de lugar e identificadores de pratos para imprimir em A4, preencher e usar na mesa.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="limite amostra" id="amostra" aria-labelledby="titulo-amostra">
       <div>
         <p class="rotulo">Receita grátis</p>
@@ -213,28 +259,12 @@
       </div>
     </section>
 
-    <section class="oferta" id="ebook" aria-labelledby="titulo-ebook">
-      <div class="limite oferta-dentro">
-        <img class="capa" src="./assets/capa-ceia-de-casa.jpg" width="480" height="832" loading="lazy"
-          alt="Capa do e-book Ceia de Casa">
-        <div class="oferta-cabecalho">
-          <p class="rotulo">E-book + 2 bônus</p>
-          <h2 id="titulo-ebook">Ceia de Casa</h2>
-        </div>
-        <div class="oferta-detalhes">
-          <div class="oferta-bonus">
-            <strong>Planner da Ceia + Kit Mesa de Natal</strong>
-            <p>Os dois bônus estão incluídos no preço do e-book.</p>
-          </div>
-          <ul>
-            <li>10 receitas ilustradas com rendimento, tempo estimado e modo de preparo</li>
-            <li>Cardápio para seis pessoas e lista de compras por seção</li>
-            <li>Cronograma da véspera até a hora de servir</li>
-          </ul>
-          <a class="botao" href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Comprar por R$ 14,90</a>
-          <p class="entrega-compra">Pagamento único na Flowyn. Acesso digital após a confirmação.</p>
-        </div>
+    <section class="fechamento limite" aria-label="Comprar o e-book Ceia de Casa">
+      <div>
+        <h2>Planeje a ceia de Natal da sua família</h2>
+        <p>O e-book, o Planner da Ceia e o Kit Mesa de Natal na mesma compra.</p>
       </div>
+      <a class="botao" href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Comprar por R$ 14,90</a>
     </section>
   </main>
   <footer class="limite rodape">Ceia de Casa · Receitas de Natal</footer>
