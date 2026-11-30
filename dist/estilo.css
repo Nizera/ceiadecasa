@@ -128,6 +128,23 @@ summary { cursor: pointer; font-weight: 700; }
 .receita h3 { margin-top: 1rem; font-size: 1rem; }
 .receita ul, .receita ol, .oferta ul { padding-left: 1.25rem; }
 .receita li + li, .oferta li + li { margin-top: .4rem; }
+.destaques { padding-block: clamp(2.5rem, 5vw, 4rem); background: var(--pinheiro); color: var(--creme); }
+.destaques h2 { margin-top: 0; }
+.destaques-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .9rem; }
+.destaque {
+  display: grid;
+  grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.65rem, 1.5vw, 1rem);
+  padding: clamp(.75rem, 1.6vw, 1.1rem);
+  border-radius: .35rem;
+  color: var(--pinheiro);
+  background: var(--creme);
+}
+.destaque img { display: block; width: 100%; height: auto; aspect-ratio: 1.1; object-fit: cover; border-radius: .2rem; }
+.destaque img.destaque-kit { padding: .25rem; object-fit: contain; background: #ecdcc3; }
+.destaque h3 { margin-bottom: .35rem; font: bold clamp(1.2rem, 2vw, 1.5rem)/1.15 Georgia, serif; }
+.destaques-nota { margin-top: .9rem; font-size: .875rem; }
 .oferta { border-top: 1px solid var(--traco); background: #f4ead8; }
 .oferta-dentro {
   display: grid;
@@ -153,6 +170,7 @@ summary { cursor: pointer; font-weight: 700; }
 .rodape { padding-block: 1.45rem; font-size: .9rem; }
 
 @media (max-width: 48rem) {
+  .destaques-lista { grid-template-columns: 1fr; }
   .abertura, .amostra, .previa-dentro { grid-template-columns: 1fr; }
   .abertura { gap: 1.4rem; padding-block: 1.85rem 2.5rem; }
   .abertura-acoes { margin-top: 1rem; }
