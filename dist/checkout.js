@@ -1,7 +1,7 @@
 const landingParams = new URLSearchParams(window.location.search);
 const trackingKeys = [
   "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term",
-  "fbclid", "gclid", "ttclid", "src", "sck",
+  "fbclid", "gclid", "ttclid", "src", "sck", "product_id",
 ];
 
 for (const link of document.querySelectorAll("a[data-checkout]")) {
