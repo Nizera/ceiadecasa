@@ -12,16 +12,44 @@
   <script src="https://www.flowyn.com.br/t/a201541d-a959-4b19-b91d-c56926554a24.js" data-initiate-checkout="false" async></script>
 </head>
 <body>
+  <p class="faixa-promo">Promoção de Natal: de <s>R$ 29,90</s> por <strong>R$ 14,90</strong> · e-book + 2 bônus para imprimir</p>
   <header class="topo">
     <div class="limite barra">
       <a class="marca" href="#" aria-label="Ceia de Casa, início">Ceia de Casa<span>.</span></a>
-      <nav aria-label="Navegação principal">
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu-principal" class="menu-principal" aria-label="Navegação principal" hidden>
         <a href="#por-dentro">Veja por dentro</a>
         <a href="#cardapio">Cardápio</a>
         <a href="#amostra">Receita grátis</a>
+        <a href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Comprar por R$ 14,90</a>
       </nav>
     </div>
   </header>
+  <script>
+    (function () {
+      var botao = document.querySelector('.menu-botao');
+      var menu = document.getElementById('menu-principal');
+      function fechar() {
+        menu.hidden = true;
+        botao.setAttribute('aria-expanded', 'false');
+        botao.setAttribute('aria-label', 'Abrir menu');
+      }
+      botao.addEventListener('click', function () {
+        var abrir = menu.hidden;
+        menu.hidden = !abrir;
+        botao.setAttribute('aria-expanded', String(abrir));
+        botao.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) fechar();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') fechar();
+      });
+    })();
+  </script>
   <main>
     <section class="abertura limite" aria-labelledby="titulo">
       <div class="abertura-texto">
@@ -29,7 +57,7 @@
         <h1 id="titulo">Receitas de Natal para reunir a família</h1>
         <p class="resumo">Prepare uma ceia para seis pessoas com cardápio, lista de compras e cronograma. Adiante parte do preparo na véspera e tenha mais tempo para sentar à mesa com a família.</p>
         <p class="abertura-inclusos">10 receitas ilustradas <span aria-hidden="true">·</span> 2 bônus para imprimir</p>
-        <p class="abertura-preco"><strong>R$ 14,90</strong> <span>pagamento único · 3 PDFs por e-mail</span></p>
+        <p class="abertura-preco"><s class="preco-antigo">R$ 29,90</s> <strong>R$ 14,90</strong> <span>pagamento único · 3 PDFs por e-mail</span></p>
         <div class="abertura-acoes">
           <a class="botao" href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Quero organizar minha ceia</a>
           <a class="link-bonus" href="#por-dentro">Ver o que vem no e-book</a>
@@ -167,7 +195,7 @@
             <li>Cardápio para seis pessoas e lista de compras por seção</li>
             <li>Cronograma da véspera até a hora de servir</li>
           </ul>
-          <p class="preco-oferta"><strong>R$ 14,90</strong> <span>Pagamento único</span></p>
+          <p class="preco-oferta"><s class="preco-antigo">R$ 29,90</s> <strong>R$ 14,90</strong> <span>Pagamento único</span></p>
           <a class="botao" href="https://www.flowyn.com.br/checkout/afe9b4b0-6f23-4266-b1b1-6e3b22aeee6a" data-checkout>Comprar e receber os 3 PDFs</a>
           <p class="entrega-compra">Você recebe os arquivos por e-mail após a confirmação do pagamento na Flowyn.</p>
         </div>
