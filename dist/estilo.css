@@ -198,3 +198,29 @@ summary { cursor: pointer; font-weight: 700; }
   nav { flex-wrap: wrap; }
   .marca { font-size: 1.3rem; }
 }
+
+
+.abertura-preco { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .65rem; margin-top: 1.15rem; }
+.abertura-preco strong { color: var(--vinho); font: bold clamp(2rem, 4vw, 2.75rem)/1 Georgia, serif; }
+.abertura-preco span, .abertura-entrega { font-size: .92rem; }
+.abertura-entrega { margin-top: .7rem; }
+.video-vendas { display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 22rem); align-items: center; gap: clamp(2rem, 6vw, 5rem); padding-block: 4rem; }
+.video-texto { max-width: 36rem; }
+.video-texto ul { padding-left: 1.2rem; }
+.video-texto li + li { margin-top: .35rem; }
+.video-moldura { justify-self: center; width: min(100%, 22rem); }
+.video-moldura video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: var(--pinheiro); border-radius: .35rem; box-shadow: .35rem .7rem 1.5rem #20372d2b; }
+.video-moldura figcaption { margin-top: .6rem; color: var(--vinho); font-size: .85rem; text-align: center; }
+.perguntas { padding-block: 4rem; }
+.perguntas h2 { max-width: 16ch; }
+.perguntas-lista { display: grid; gap: .75rem; max-width: 52rem; }
+.perguntas details p { margin-top: .65rem; }
+.cta-fixo { display: none; }
+
+@media (max-width: 48rem) {
+  .video-vendas { grid-template-columns: 1fr; padding-block: 2.75rem; }
+  .video-texto { max-width: none; }
+  .perguntas { padding-block: 2.75rem; }
+  body { padding-bottom: 4.75rem; }
+  .cta-fixo { position: fixed; z-index: 10; right: 1rem; bottom: 1rem; left: 1rem; display: block; padding: .95rem 1rem; border-radius: .3rem; background: var(--vinho); color: white; font-weight: 800; text-align: center; text-decoration: none; box-shadow: 0 .6rem 1.4rem #20372d45; }
+}
