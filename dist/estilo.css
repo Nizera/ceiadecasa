@@ -118,14 +118,19 @@ h2 { font-size: clamp(2.5rem, 5.3vw, 4.45rem); margin-block: .6rem 1.25rem; }
 .bonus { padding-block: 4rem; }
 .bonus h2 { max-width: 20ch; margin-bottom: .65rem; }
 .bonus-intro { max-width: 52ch; }
-.bonus-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.6rem; }
+.bonus-lista { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-top: 1.6rem; }
 .bonus-cartao { overflow: hidden; border: 1px solid var(--traco); border-radius: .4rem; }
-.bonus-previa { display: flex; align-items: center; justify-content: center; padding: 1.2rem 1rem; }
+.bonus-previa { display: flex; align-items: center; justify-content: center; aspect-ratio: 1.18; padding: 1.2rem 1rem; }
 .bonus-previa-planner { background: var(--pinheiro); }
 .bonus-previa-mesa { background: var(--vinho); }
 .bonus-previa img { display: block; width: clamp(5.75rem, 25%, 7.25rem); height: auto; box-shadow: 0 .45rem .85rem #0004; }
 .bonus-previa img:first-child { transform: rotate(-9deg); }
 .bonus-previa img:last-child { margin-left: -.75rem; transform: rotate(7deg); }
+.bonus-previa-real { padding: 0; background: #f4ead8; }
+.bonus-previa-real img { width: 100%; height: 100%; object-fit: cover; object-position: top; box-shadow: none; }
+.bonus-previa-real img:first-child, .bonus-previa-real img:last-child { margin-left: 0; transform: none; }
+.oferta-itens li { margin-top: .55rem; }
+.oferta-cabecalho h2 { font-size: clamp(2.15rem, 4.6vw, 3.6rem); }
 .bonus-texto { padding: 1.15rem 1.3rem 1.35rem; }
 .bonus-texto h3 { margin-bottom: .35rem; font: bold clamp(1.45rem, 3vw, 1.9rem)/1.1 Georgia, serif; }
 .amostra { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 2rem; padding-block: 4rem; }
@@ -195,9 +200,12 @@ summary { cursor: pointer; font-weight: 700; }
   .oferta-detalhes { grid-column: 1 / -1; }
 }
 
+@media (max-width: 48rem) {
+  .bonus-lista { grid-template-columns: 1fr; }
+  .bonus-previa { aspect-ratio: 1.45; }
+}
 @media (max-width: 35rem) {
   .carrossel-lista { grid-auto-columns: 86%; }
-  .bonus-lista { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 26rem) {
